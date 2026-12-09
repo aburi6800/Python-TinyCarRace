@@ -13,7 +13,7 @@ A retro-like car racing game made with python and tkinter.
 ## Requirements
 
 * Python 3.5 Leter.  
-* Pillow 7.0 Leter.  
+* Pillow 10.2.0 or later (10.x).  
 
 The installation of Pillow compatible with the Python version is done below:  
 ```
